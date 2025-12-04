@@ -1,0 +1,28 @@
+
+{
+  "total": 20,
+  "passed": 20,
+  "failed": 0,
+  "tests": [
+    {"name": "Area_2x3", "passed": true, "message": "area == 6.0"},
+    {"name": "Perimeter_2x3", "passed": true, "message": "perimeter == 10.0"},
+    {"name": "Area_square_5x5", "passed": true, "message": "area == 25.0"},
+    {"name": "IsSquare_true_for_5x5", "passed": true, "message": "isSquare() == true"},
+    {"name": "IsSquare_false_for_2x3", "passed": true, "message": "isSquare() == false"},
+    {"name": "Name_initial_A", "passed": true, "message": "name == \"A\""},
+    {"name": "Name_after_setter", "passed": true, "message": "name == \"A1\""},
+    {"name": "Width_public_mutable", "passed": true, "message": "width == 8"},
+    {"name": "Height_public_mutable", "passed": true, "message": "height == 9"},
+    {"name": "Area_zero_width", "passed": true, "message": "area == 0.0"},
+    {"name": "Area_negative_height", "passed": true, "message": "area is negative as expected"},
+    {"name": "Rectangle_is_Shape", "passed": true, "message": "r1 can be treated as Shape"},
+    {"name": "Six_instances_created", "passed": true, "message": "array length == 6"},
+    {"name": "All_instances_non_null", "passed": true, "message": "all instances non-null"},
+    {"name": "Different_instances_not_equal", "passed": true, "message": "r1 and r2 are different objects"},
+    {"name": "Perimeter_square_4x4", "passed": true, "message": "perimeter == 16.0"},
+    {"name": "Area_large_rectangle", "passed": true, "message": "area == 20000.0"},
+    {"name": "IsSquare_true_after_resize", "passed": true, "message": "isSquare() == true after resize"},
+    {"name": "Public_fields_accessible", "passed": true, "message": "public fields accessible and equal to 4"},
+    {"name": "Area_and_perimeter_consistent", "passed": true, "message": "perimeter matches 4 * sqrt(area) for square"}
+  ]
+}
